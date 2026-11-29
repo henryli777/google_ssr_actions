@@ -2573,5 +2573,7 @@
   "https://link123.52pokemon66.cc/api/v1/client/subscribe?token=7d5379dc0ca6bf13893ce9275a7fc5a6": "2026-11-29",
   "https://mojie.co/api/v1/client/subscribe?token=d688744caecc938a6ad20b1f7d3a1fbd": "2026-11-29",
   "https://sub.example.com/api/v1/client/subscribe?token=abc123def456": "2026-11-29",
-  "https://sub.example.invalid/api/v1/client/subscribe?token=DEMO": "2026-11-29"
+  "https://sub.example.invalid/api/v1/client/subscribe?token=DEMO": "2026-11-29",
+  "https://103.238.129.250:63888/api/v1/client/subscribe?token=44a73a2947e6e284ecb6a8a1c9650658": "2026-11-29",
+  "https://sub1.smallstrawberry.com/api/v1/client/subscribe?token=b6b056c3376343bf9b6d5695b6271efd": "2026-11-29"
 }

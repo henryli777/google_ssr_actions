@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T01:51:29.225878",
+  "timestamp": "2026-11-29T11:28:58.387146",
   "query": "\"api/v1/client/subscribe?token=\"",
   "search_type": "batch_regions",
   "regions_summary": "批量搜索 4 个地区: 沙特阿拉伯, 土耳其, 以色列, 印度",
@@ -10,13 +10,14 @@
     "印度 (gl=in, hl=hi, lr=lang_hi|lang_en|lang_zh-CN)"
   ],
   "regions_count": 4,
-  "total_urls": 5,
-  "original_urls": 15,
+  "total_urls": 6,
+  "original_urls": 21,
   "urls": [
-    "https://sub.example.com/api/v1/client/subscribe?token=abc123def456",
+    "https://mojie.co/api/v1/client/subscribe?token=d688744caecc938a6ad20b1f7d3a1fbd",
+    "https://sub1.smallstrawberry.com/api/v1/client/subscribe?token=b6b056c3376343bf9b6d5695b6271efd",
+    "https://103.238.129.250:63888/api/v1/client/subscribe?token=44a73a2947e6e284ecb6a8a1c9650658",
     "https://xxx/api/v1/client/subscribe?token=xxxx",
-    "https://example.com/api/v1/client/subscribe?token=xxx",
-    "https://sub.example.com/api/v1/client/subscribe?token=abc123",
-    "https://mojie.co/api/v1/client/subscribe?token=d688744caecc938a6ad20b1f7d3a1fbd"
+    "https://sub.example.com/api/v1/client/subscribe?token=xxxx",
+    "https://nano.nachoneko.cn/api/v1/client/subscribe?token=8302339a3bcd3e745beee243cc726e9a"
   ]
 }
