@@ -2576,5 +2576,6 @@
   "https://sub.example.invalid/api/v1/client/subscribe?token=DEMO": "2026-11-29",
   "https://103.238.129.250:63888/api/v1/client/subscribe?token=44a73a2947e6e284ecb6a8a1c9650658": "2026-11-29",
   "https://sub1.smallstrawberry.com/api/v1/client/subscribe?token=b6b056c3376343bf9b6d5695b6271efd": "2026-11-29",
-  "https://sub2.smallstrawberry.com/api/v1/client/subscribe?token=945c19433127c649960d06524ab49118": "2026-11-30"
+  "https://sub2.smallstrawberry.com/api/v1/client/subscribe?token=945c19433127c649960d06524ab49118": "2026-11-30",
+  "http://38.55.97.141:12321/api/v1/client/subscribe?token=553c4a452ae52103d61db5361ba54fe3": "2026-11-30"
 }
