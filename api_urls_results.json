@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T12:55:22.818375",
+  "timestamp": "2026-12-01T05:29:49.462389",
   "query": "\"api/v1/client/subscribe?token=\"",
   "search_type": "batch_regions",
   "regions_summary": "批量搜索 4 个地区: 沙特阿拉伯, 土耳其, 以色列, 印度",
@@ -10,10 +10,13 @@
     "印度 (gl=in, hl=hi, lr=lang_hi|lang_en|lang_zh-CN)"
   ],
   "regions_count": 4,
-  "total_urls": 2,
-  "original_urls": 12,
+  "total_urls": 5,
+  "original_urls": 23,
   "urls": [
     "https://47.76.191.105:4500/api/v1/client/subscribe?token=a98b769d3b4fe2d33586366bc0221cf7",
-    "http://38.55.97.141:12321/api/v1/client/subscribe?token=553c4a452ae52103d61db5361ba54fe3"
+    "https://sub.example-panel.tld/api/v1/client/subscribe?token=9f8e7d6c5b4a3210",
+    "https://domain.com/api/v1/client/subscribe?token=xxx",
+    "https://sub.example.invalid/api/v1/client/subscribe?token=a8f9c2e",
+    "https://sub.example-airport.com/api/v1/client/subscribe?token=a8f92c3e1b7d40e59a"
   ]
 }
