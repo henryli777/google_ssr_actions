@@ -1824,6 +1824,7 @@
   "https://sub.easyinternet.one/api/v1/client/subscribe?token=f84c3d8ec12d0358cf3ded1095ebe95c",
   "https://sub.example-airport.com/api/v1/client/subscribe?token=a8f92c3e1b7d40e59a",
   "https://sub.example-panel.tld/api/v1/client/subscribe?token=9f8e7d6c5b4a3210",
+  "https://sub.example.com/api/v1/client/subscribe?token=8f2c",
   "https://sub.example.com/api/v1/client/subscribe?token=8f3a2b1c9d4e5f6a",
   "https://sub.example.com/api/v1/client/subscribe?token=REDACTED",
   "https://sub.example.com/api/v1/client/subscribe?token=YOUR",
