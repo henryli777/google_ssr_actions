@@ -984,10 +984,10 @@
     "next_allowed_at": 1789773873.0428169
   },
   "https://xsus.wiki/api/v1/client/subscribe?token=6495212423962c7d93a377262920e035": {
-    "hits": 136,
+    "hits": 137,
     "last_reason": "body-hint",
-    "last_at": 1795750276.84998,
-    "next_allowed_at": 1795836676.84998
+    "last_at": 1796394062.2334373,
+    "next_allowed_at": 1796480462.2334373
   },
   "https://xsus.wiki/api/v1/client/subscribe?token=692086980b92288e2379b953f7a42748": {
     "hits": 133,
@@ -2274,10 +2274,10 @@
     "next_allowed_at": 1790638815.6808457
   },
   "http://x2b.eans.top/api/v1/client/subscribe?token=d4985576dd91f013f646b8b436ece788": {
-    "hits": 28,
+    "hits": 29,
     "last_reason": "body-hint",
-    "last_at": 1789322316.10454,
-    "next_allowed_at": 1789408716.10454
+    "last_at": 1796394062.2334373,
+    "next_allowed_at": 1796480462.2334373
   },
   "http://x2b.eans.top/api/v1/client/subscribe?token=d7096344a577d0e7d16c3051a3902adc": {
     "hits": 25,
@@ -4440,10 +4440,10 @@
     "next_allowed_at": 1794014614.215588
   },
   "https://subtwo.arisaka.io/api/v1/client/subscribe?token=6ab4a8c0c632f45ecd35b75fa3bfcefe": {
-    "hits": 278,
-    "last_reason": "body-hint",
-    "last_at": 1796261848.3351905,
-    "next_allowed_at": 1796348248.3351905
+    "hits": 279,
+    "last_reason": "http 403",
+    "last_at": 1796394062.2334373,
+    "next_allowed_at": 1796480462.2334373
   },
   "https://webget.yfjc.xyz/api/v1/client/subscribe?token=c47cb593f47fcca611769f614c27b6d3": {
     "hits": 372,
@@ -4704,10 +4704,10 @@
     "next_allowed_at": 1796442985.091507
   },
   "https://xsus.moe/api/v1/client/subscribe?token=4c1f8f412cd5e46a7fa883ef9f08a04c": {
-    "hits": 270,
-    "last_reason": "body-hint",
-    "last_at": 1796261848.3351905,
-    "next_allowed_at": 1796348248.3351905
+    "hits": 271,
+    "last_reason": "http 403",
+    "last_at": 1796394062.2334373,
+    "next_allowed_at": 1796480462.2334373
   },
   "https://pub04.20251020a.top/api/v1/client/subscribe?token=16c299297bca84972869464564f5cc9d": {
     "hits": 272,
@@ -6576,10 +6576,10 @@
     "next_allowed_at": 1796442985.091507
   },
   "https://su.gwzxwk.com/api/v1/client/subscribe?token=beb83b46a24b24976fb5382f3fab7157": {
-    "hits": 237,
-    "last_reason": "body-hint",
-    "last_at": 1796261848.3351905,
-    "next_allowed_at": 1796348248.3351905
+    "hits": 238,
+    "last_reason": "http 403",
+    "last_at": 1796394062.2334373,
+    "next_allowed_at": 1796480462.2334373
   },
   "https://www.yuntt.sbs/api/v1/client/subscribe?token=223aa5d1dd79d32ec8aa1b1d25a9f0e4": {
     "hits": 262,
@@ -7716,10 +7716,10 @@
     "next_allowed_at": 1796068648.3994472
   },
   "https://su.gwzxwk.com/api/v1/client/subscribe?token=c2c077c5c497219a9564844bbd6395a3": {
-    "hits": 204,
-    "last_reason": "body-hint",
-    "last_at": 1796261848.3351905,
-    "next_allowed_at": 1796348248.3351905
+    "hits": 205,
+    "last_reason": "http 403",
+    "last_at": 1796394062.2334373,
+    "next_allowed_at": 1796480462.2334373
   },
   "https://jkcloud.icu/api/v1/client/subscribe?token=0dc73c2e48565643dd7f35d53f401ba5": {
     "hits": 233,
@@ -10188,10 +10188,10 @@
     "next_allowed_at": 1796442985.091507
   },
   "https://shan-cloud.xyz/api/v1/client/subscribe?token=04421035360f78f0c679ab4f46475766": {
-    "hits": 104,
+    "hits": 105,
     "last_reason": "body-hint",
-    "last_at": 1796103164.6524754,
-    "next_allowed_at": 1796189564.6524754
+    "last_at": 1796394062.2334373,
+    "next_allowed_at": 1796480462.2334373
   },
   "https://sub123.71345.xyz/api/v1/client/subscribe?token=67d0e817bbb631b2aa14bfe031334415": {
     "hits": 116,
@@ -12498,10 +12498,10 @@
     "next_allowed_at": 1796442985.091507
   },
   "https://su.gwzxwk.com/api/v1/client/subscribe?token=e5b6daf5bad085c7da5a035cb20e2922": {
-    "hits": 58,
-    "last_reason": "body-hint",
-    "last_at": 1796261848.3351905,
-    "next_allowed_at": 1796348248.3351905
+    "hits": 59,
+    "last_reason": "http 403",
+    "last_at": 1796394062.2334373,
+    "next_allowed_at": 1796480462.2334373
   },
   "https://sub.xxx.com/api/v1/client/subscribe?token=abc123def456": {
     "hits": 16,
@@ -14832,57 +14832,63 @@
     "next_allowed_at": 1795983148.3994472
   },
   "http://38.55.97.141:12321/api/v1/client/subscribe?token=553c4a452ae52103d61db5361ba54fe3": {
-    "hits": 6,
+    "hits": 7,
     "last_reason": "body-hint",
-    "last_at": 1796356585.091507,
-    "next_allowed_at": 1796385385.091507
+    "last_at": 1796394062.2334373,
+    "next_allowed_at": 1796451662.2334373
   },
   "https://sub.example-airport.com/api/v1/client/subscribe?token=a8f92c3e1b7d40e59a": {
-    "hits": 4,
+    "hits": 5,
     "last_reason": "body-hint",
-    "last_at": 1796356585.091507,
-    "next_allowed_at": 1796363785.091507
+    "last_at": 1796394062.2334373,
+    "next_allowed_at": 1796408462.2334373
   },
   "https://sub.example-panel.tld/api/v1/client/subscribe?token=9f8e7d6c5b4a3210": {
-    "hits": 4,
+    "hits": 5,
     "last_reason": "body-hint",
-    "last_at": 1796356585.091507,
-    "next_allowed_at": 1796363785.091507
+    "last_at": 1796394062.2334373,
+    "next_allowed_at": 1796408462.2334373
   },
   "https://sub.example.invalid/api/v1/client/subscribe?token=a8f9c2e": {
-    "hits": 4,
+    "hits": 5,
     "last_reason": "body-hint",
-    "last_at": 1796356585.091507,
-    "next_allowed_at": 1796363785.091507
+    "last_at": 1796394062.2334373,
+    "next_allowed_at": 1796408462.2334373
   },
   "https://47.76.191.105:4500/api/v1/client/subscribe?token=a98b769d3b4fe2d33586366bc0221cf7": {
-    "hits": 3,
+    "hits": 4,
     "last_reason": "http 403",
-    "last_at": 1796356585.091507,
-    "next_allowed_at": 1796360185.091507
+    "last_at": 1796394062.2334373,
+    "next_allowed_at": 1796401262.2334373
   },
   "https://link123.52pokemon66.cc/api/v1/client/subscribe?token=136c3539523e4f5243874a78486f2fe8": {
-    "hits": 3,
+    "hits": 4,
     "last_reason": "http 403",
-    "last_at": 1796356585.091507,
-    "next_allowed_at": 1796360185.091507
+    "last_at": 1796394062.2334373,
+    "next_allowed_at": 1796401262.2334373
   },
   "https://link123.52pokemon66.cc/api/v1/client/subscribe?token=a43490c931bf8915adefcb8a8ad35ad7": {
-    "hits": 3,
+    "hits": 4,
     "last_reason": "http 403",
-    "last_at": 1796356585.091507,
-    "next_allowed_at": 1796360185.091507
+    "last_at": 1796394062.2334373,
+    "next_allowed_at": 1796401262.2334373
   },
   "https://sub.beixueclouds.shop/api/v1/client/subscribe?token=besnow": {
-    "hits": 3,
+    "hits": 4,
     "last_reason": "body-hint",
-    "last_at": 1796356585.091507,
-    "next_allowed_at": 1796360185.091507
+    "last_at": 1796394062.2334373,
+    "next_allowed_at": 1796401262.2334373
   },
   "https://sub.example.com/api/v1/client/subscribe?token=8f2c": {
+    "hits": 2,
+    "last_reason": "body-hint",
+    "last_at": 1796394062.2334373,
+    "next_allowed_at": 1796395862.2334373
+  },
+  "https://chenxing.shop/api/v1/client/subscribe?token=ad5f221fd8cc7be8b2835ac0a05e661e": {
     "hits": 1,
     "last_reason": "body-hint",
-    "last_at": 1796356585.091507,
-    "next_allowed_at": 1796357485.091507
+    "last_at": 1796394062.2334373,
+    "next_allowed_at": 1796394962.2334373
   }
 }
