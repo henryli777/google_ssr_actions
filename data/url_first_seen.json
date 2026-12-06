@@ -2589,5 +2589,9 @@
   "https://sub.example.com/api/v1/client/subscribe?token=8f2c": "2026-12-04",
   "https://su.anywayfosec.xyz/api/v1/client/subscribe?token=zj6o3gonvgtl3mg4e7c5bftf9d7l96k6": "2026-12-05",
   "https://sub.airport-a.com/api/v1/client/subscribe?token=TOKEN": "2026-12-05",
-  "https://sub.airport-b.com/api/v1/client/subscribe?token=TOKEN": "2026-12-05"
+  "https://sub.airport-b.com/api/v1/client/subscribe?token=TOKEN": "2026-12-05",
+  "https://sub.airport-backup.com/api/v1/client/subscribe?token=TOKEN2": "2026-12-06",
+  "https://sub.airport-primary.com/api/v1/client/subscribe?token=TOKEN1": "2026-12-06",
+  "https://sub.example.org/api/v1/client/subscribe?token=8f3a9c2e7b1d4f60a5c8e2d9b7f1a3c6": "2026-12-06",
+  "https://sub.example.org/api/v1/client/subscribe?token=REDACTED": "2026-12-06"
 }
