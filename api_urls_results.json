@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T15:12:04.253588",
+  "timestamp": "2026-12-07T06:02:44.434798",
   "query": "\"api/v1/client/subscribe?token=\"",
   "search_type": "batch_regions",
   "regions_summary": "批量搜索 4 个地区: 沙特阿拉伯, 土耳其, 以色列, 印度",
@@ -10,9 +10,14 @@
     "印度 (gl=in, hl=hi, lr=lang_hi|lang_en|lang_zh-CN)"
   ],
   "regions_count": 4,
-  "total_urls": 1,
-  "original_urls": 1,
+  "total_urls": 6,
+  "original_urls": 12,
   "urls": [
-    "https://212.47.238.39/api/v1/client/subscribe?token=7cbf6000a7f85f549b9704d3ec7dfc8b"
+    "https://sub.jiediandaquan.pro/api/v1/client/subscribe?token=free",
+    "https://xxx.com/api/v1/client/subscribe?token=xxxx",
+    "https://your-provider-domain/api/v1/client/subscribe?token=YOUR",
+    "https://example.com/api/v1/client/subscribe?token=xxxx",
+    "https://sub.example.com/api/v1/client/subscribe?token=xxxx",
+    "https://sub.example.com/api/v1/client/subscribe?token=8f9a2c4b7e1d"
   ]
 }

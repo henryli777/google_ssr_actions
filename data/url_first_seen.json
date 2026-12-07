@@ -2594,5 +2594,8 @@
   "https://sub.airport-primary.com/api/v1/client/subscribe?token=TOKEN1": "2026-12-06",
   "https://sub.example.org/api/v1/client/subscribe?token=8f3a9c2e7b1d4f60a5c8e2d9b7f1a3c6": "2026-12-06",
   "https://sub.example.org/api/v1/client/subscribe?token=REDACTED": "2026-12-06",
-  "https://212.47.238.39/api/v1/client/subscribe?token=7cbf6000a7f85f549b9704d3ec7dfc8b": "2026-12-06"
+  "https://212.47.238.39/api/v1/client/subscribe?token=7cbf6000a7f85f549b9704d3ec7dfc8b": "2026-12-06",
+  "https://sub.example.com/api/v1/client/subscribe?token=8f9a2c4b7e1d": "2026-12-07",
+  "https://sub.jiediandaquan.pro/api/v1/client/subscribe?token=free": "2026-12-07",
+  "https://your-provider-domain/api/v1/client/subscribe?token=YOUR": "2026-12-07"
 }
