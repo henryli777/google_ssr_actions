@@ -2599,5 +2599,6 @@
   "https://sub.jiediandaquan.pro/api/v1/client/subscribe?token=free": "2026-12-07",
   "https://your-provider-domain/api/v1/client/subscribe?token=YOUR": "2026-12-07",
   "https://sub.feimaoyun.com/api/v1/client/subscribe?token=BACKUP": "2026-12-08",
-  "https://sub.guangsuyun.com/api/v1/client/subscribe?token=PRIMARY": "2026-12-08"
+  "https://sub.guangsuyun.com/api/v1/client/subscribe?token=PRIMARY": "2026-12-08",
+  "https://sub3.smallstrawberry.com/api/v1/client/subscribe?token=7071ae01578ed1b1302e7645cd6c3ca2": "2026-12-09"
 }
