@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T09:30:33.193260",
+  "timestamp": "2026-12-10T02:21:11.573264",
   "query": "\"api/v1/client/subscribe?token=\"",
   "search_type": "batch_regions",
   "regions_summary": "批量搜索 4 个地区: 沙特阿拉伯, 土耳其, 以色列, 印度",
@@ -11,9 +11,9 @@
   ],
   "regions_count": 4,
   "total_urls": 2,
-  "original_urls": 9,
+  "original_urls": 6,
   "urls": [
-    "https://xxx.com/api/v1/client/subscribe?token=abcdef123456",
-    "https://su.anywayfosec.xyz/api/v1/client/subscribe?token=pggknpbhd50stwdys89hjzkibxylwa3t"
+    "https://sub.example.com/api/v1/client/subscribe?token=abc123def456",
+    "http://120.79.227.62:8881/【删除】api/v1/client/subscribe?token=7048f38a48a89e6cbdbe34d144401bff"
   ]
 }
