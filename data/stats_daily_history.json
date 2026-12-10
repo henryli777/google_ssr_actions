@@ -1,13 +1,5 @@
 [
   {
-    "date": "2025-12-02",
-    "google_added": 116,
-    "github_added": 3,
-    "new_total": 0,
-    "removed_total": 27,
-    "alive_total": 119
-  },
-  {
     "date": "2025-12-03",
     "google_added": 105,
     "github_added": 4,
@@ -3097,6 +3089,15 @@
   },
   {
     "date": "2026-12-10",
+    "google_added": 88,
+    "github_added": 1,
+    "telegram_added": 0,
+    "new_total": 0,
+    "removed_total": 0,
+    "alive_total": 89
+  },
+  {
+    "date": "2026-12-11",
     "google_added": 88,
     "github_added": 1,
     "telegram_added": 0,
