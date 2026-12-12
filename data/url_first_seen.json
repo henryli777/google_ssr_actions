@@ -2602,5 +2602,7 @@
   "https://sub.guangsuyun.com/api/v1/client/subscribe?token=PRIMARY": "2026-12-08",
   "https://sub3.smallstrawberry.com/api/v1/client/subscribe?token=7071ae01578ed1b1302e7645cd6c3ca2": "2026-12-09",
   "https://example.com/api/v1/client/subscribe?token=xxxxxxxxxxxxxxxxxxxxxx": "2026-12-11",
-  "https://your-sub-domain.example/api/v1/client/subscribe?token=xxx": "2026-12-11"
+  "https://your-sub-domain.example/api/v1/client/subscribe?token=xxx": "2026-12-11",
+  "https://example.com/api/v1/client/subscribe?token=REPLACE": "2026-12-12",
+  "https://sub.example-domain.com/api/v1/client/subscribe?token=a1b2c3d4e5f6": "2026-12-12"
 }
