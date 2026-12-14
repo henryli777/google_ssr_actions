@@ -522,10 +522,10 @@
     "next_allowed_at": 1797294714.4464362
   },
   "https://qufanfan.info/api/v1/client/subscribe?token=00d1eff0820cffa7b904f3ed0dcee8d9": {
-    "hits": 321,
+    "hits": 322,
     "last_reason": "http 403",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://www.djjc.cfd/api/v1/client/subscribe?token=eb6fb117e1c1cbe8041e0e0a00935b85": {
     "hits": 405,
@@ -1404,10 +1404,10 @@
     "next_allowed_at": 1797294714.4464362
   },
   "https://s.gwzxwk.com/api/v1/client/subscribe?token=f7577a5ef586b00d0774112a337c2d1e": {
-    "hits": 246,
+    "hits": 247,
     "last_reason": "http 403",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://riolu.azure-api.net/api/v1/client/subscribe?token=4881d2ce996e6494d53a0d9598557352": {
     "hits": 394,
@@ -4704,10 +4704,10 @@
     "next_allowed_at": 1797294714.4464362
   },
   "https://xsus.moe/api/v1/client/subscribe?token=4c1f8f412cd5e46a7fa883ef9f08a04c": {
-    "hits": 277,
+    "hits": 278,
     "last_reason": "http 403",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://pub04.20251020a.top/api/v1/client/subscribe?token=16c299297bca84972869464564f5cc9d": {
     "hits": 280,
@@ -6576,10 +6576,10 @@
     "next_allowed_at": 1797294714.4464362
   },
   "https://su.gwzxwk.com/api/v1/client/subscribe?token=beb83b46a24b24976fb5382f3fab7157": {
-    "hits": 244,
+    "hits": 245,
     "last_reason": "http 403",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://www.yuntt.sbs/api/v1/client/subscribe?token=223aa5d1dd79d32ec8aa1b1d25a9f0e4": {
     "hits": 270,
@@ -7494,10 +7494,10 @@
     "next_allowed_at": 1797294714.4464362
   },
   "https://abc.xhonor.top:9066/v2b/km/api/v1/client/subscribe?token=5fc737a1ec908b63fe1bed88449ba286": {
-    "hits": 15,
-    "last_reason": "body-hint",
-    "last_at": 1792897712.2870467,
-    "next_allowed_at": 1792984112.2870467
+    "hits": 16,
+    "last_reason": "http 403",
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://1343763932-2ducwnqrch.eu-frankfurt.tencentscf.com/api/v1/client/subscribe?token=3e5491f63328b9a5427f3daac800020e": {
     "hits": 16,
@@ -7716,10 +7716,10 @@
     "next_allowed_at": 1796068648.3994472
   },
   "https://su.gwzxwk.com/api/v1/client/subscribe?token=c2c077c5c497219a9564844bbd6395a3": {
-    "hits": 211,
+    "hits": 212,
     "last_reason": "http 403",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://jkcloud.icu/api/v1/client/subscribe?token=0dc73c2e48565643dd7f35d53f401ba5": {
     "hits": 241,
@@ -9204,10 +9204,10 @@
     "next_allowed_at": 1797294714.4464362
   },
   "http://www.yhcjs5.com/api/v1/client/subscribe?token=c93d9fbb8392294dd1f0155094048ee9": {
-    "hits": 141,
-    "last_reason": "http 403",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "hits": 142,
+    "last_reason": "body-hint",
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://xsus.jolqx.cn/api/v1/client/subscribe?token=48c77a925279de459c21bba1d71f30a7": {
     "hits": 50,
@@ -9888,10 +9888,10 @@
     "next_allowed_at": 1794014614.215588
   },
   "https://ran.ranhaha.zdjzhejshsxintaid.kuaivpn.app/api/v1/client/subscribe?token=5d6efa9d5da65c1c9b9d507bdb2e9f46": {
-    "hits": 3,
+    "hits": 4,
     "last_reason": "body-hint",
-    "last_at": 1797208314.4464362,
-    "next_allowed_at": 1797211914.4464362
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797280287.4070468
   },
   "https://skyfd.chuna.nulaiha.aasxuan.yfftftf.shop/api/v1/client/subscribe?token=40940e3409d620fc16178d3450a36c3c": {
     "hits": 56,
@@ -10620,10 +10620,10 @@
     "next_allowed_at": 1797294714.4464362
   },
   "https://su.anywayfosec.xyz/api/v1/client/subscribe?token=pggknpbhd50stwdys89hjzkibxylwa3t": {
-    "hits": 45,
+    "hits": 46,
     "last_reason": "http 403",
-    "last_at": 1796808807.5428197,
-    "next_allowed_at": 1796895207.5428197
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://api.qihangj.shop/api/v1/client/subscribe?token=617476d8b37b1bb7d23fc835241a1492": {
     "hits": 103,
@@ -12498,10 +12498,10 @@
     "next_allowed_at": 1797294714.4464362
   },
   "https://su.gwzxwk.com/api/v1/client/subscribe?token=e5b6daf5bad085c7da5a035cb20e2922": {
-    "hits": 65,
+    "hits": 66,
     "last_reason": "http 403",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://sub.xxx.com/api/v1/client/subscribe?token=abc123def456": {
     "hits": 16,
@@ -13206,10 +13206,10 @@
     "next_allowed_at": 1797294714.4464362
   },
   "https://a001.microunsync.com/api/v1/client/subscribe?token=2be90a04a96ffa434532d7f02269c8e1": {
-    "hits": 49,
+    "hits": 50,
     "last_reason": "http 403",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://a001.microunsync.com/api/v1/client/subscribe?token=71b4cf3ece906508dd5334e89f8caa4a": {
     "hits": 50,
@@ -14406,10 +14406,10 @@
     "next_allowed_at": 1797294714.4464362
   },
   "https://sjc.hief.store/api/v1/client/subscribe?token=a78a7493778548000977cdd29737374d": {
-    "hits": 20,
-    "last_reason": "http 403",
-    "last_at": 1796979252.9185615,
-    "next_allowed_at": 1797065652.9185615
+    "hits": 21,
+    "last_reason": "body-hint",
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://www.yfjc.xyz/api/v1/client/subscribe?token=e1054c0d6d600e4963558b1f5d779608": {
     "hits": 22,
@@ -14460,16 +14460,16 @@
     "next_allowed_at": 1797294714.4464362
   },
   "https://sjc.hief.store/api/v1/client/subscribe?token=b30dad4bd5475bdb2482317501e24d9e": {
-    "hits": 20,
-    "last_reason": "http 403",
-    "last_at": 1796979252.9185615,
-    "next_allowed_at": 1797065652.9185615
+    "hits": 21,
+    "last_reason": "body-hint",
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://sjc.hief.store/api/v1/client/subscribe?token=c35be70a3b3274b97650ea5bb0cea865": {
-    "hits": 20,
-    "last_reason": "http 403",
-    "last_at": 1796979252.9185615,
-    "next_allowed_at": 1797065652.9185615
+    "hits": 21,
+    "last_reason": "body-hint",
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://api.ddgou.xyz/api/v1/client/subscribe?token=0a9b0ed651e65976ae7b78c52b880247": {
     "hits": 21,
@@ -14916,40 +14916,40 @@
     "next_allowed_at": 1797294714.4464362
   },
   "https://43.129.78.33:5000/api/v1/client/subscribe?token=57b624045644813dca534917c95b9983": {
-    "hits": 11,
+    "hits": 12,
     "last_reason": "http 403",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://mojie.co/api/v1/client/subscribe?token=d688744caecc938a6ad20b1f7d3a1fbd": {
-    "hits": 11,
+    "hits": 12,
     "last_reason": "http 403",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://sub.airport-backup.com/api/v1/client/subscribe?token=TOKEN2": {
-    "hits": 11,
+    "hits": 12,
     "last_reason": "body-hint",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://sub.airport-primary.com/api/v1/client/subscribe?token=TOKEN1": {
-    "hits": 11,
+    "hits": 12,
     "last_reason": "body-hint",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://sub.example.org/api/v1/client/subscribe?token=8f3a9c2e7b1d4f60a5c8e2d9b7f1a3c6": {
-    "hits": 11,
+    "hits": 12,
     "last_reason": "body-hint",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://sub.example.org/api/v1/client/subscribe?token=REDACTED": {
-    "hits": 11,
+    "hits": 12,
     "last_reason": "body-hint",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://bajie.info/api/v1/client/subscribe?token=b78803cf9d070374b55b0f686b778e05": {
     "hits": 11,
@@ -14976,57 +14976,69 @@
     "next_allowed_at": 1797294714.4464362
   },
   "https://su.anywayfosec.xyz/api/v1/client/subscribe?token=zj6o3gonvgtl3mg4e7c5bftf9d7l96k6": {
-    "hits": 2,
+    "hits": 3,
     "last_reason": "http 403",
-    "last_at": 1796808807.5428197,
-    "next_allowed_at": 1796810607.5428197
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797276687.4070468
   },
   "https://sub.example.com/api/v1/client/subscribe?token=8f9a2c4b7e1d": {
-    "hits": 9,
+    "hits": 10,
     "last_reason": "body-hint",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://sub.jiediandaquan.pro/api/v1/client/subscribe?token=free": {
-    "hits": 9,
+    "hits": 10,
     "last_reason": "body-hint",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://your-provider-domain/api/v1/client/subscribe?token=YOUR": {
-    "hits": 9,
+    "hits": 10,
     "last_reason": "body-hint",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://proxyinfo.net/api/v1/client/subscribe?token=fca3a71186ebce3ff4eaab35aad6ad37": {
-    "hits": 9,
+    "hits": 10,
     "last_reason": "http 403",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://sub.feimaoyun.com/api/v1/client/subscribe?token=BACKUP": {
-    "hits": 9,
+    "hits": 10,
     "last_reason": "body-hint",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://sub.guangsuyun.com/api/v1/client/subscribe?token=PRIMARY": {
-    "hits": 9,
+    "hits": 10,
     "last_reason": "body-hint",
-    "last_at": 1797146458.7291014,
-    "next_allowed_at": 1797232858.7291014
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797359487.4070468
   },
   "https://your-sub-domain.example/api/v1/client/subscribe?token=xxx": {
-    "hits": 5,
+    "hits": 6,
     "last_reason": "body-hint",
-    "last_at": 1797208314.4464362,
-    "next_allowed_at": 1797222714.4464362
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797301887.4070468
   },
   "https://sub.example-primary.invalid/api/v1/client/subscribe?token=REDACTED": {
-    "hits": 3,
+    "hits": 4,
     "last_reason": "body-hint",
-    "last_at": 1797208314.4464362,
-    "next_allowed_at": 1797211914.4464362
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797280287.4070468
+  },
+  "https://sub.example-airport.com/api/v1/client/subscribe?token=a1b2c3d4e5f6": {
+    "hits": 1,
+    "last_reason": "body-hint",
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797273987.4070468
+  },
+  "https://sub.example.com/api/v1/client/subscribe?token=xxxxxx": {
+    "hits": 1,
+    "last_reason": "body-hint",
+    "last_at": 1797273087.4070468,
+    "next_allowed_at": 1797273987.4070468
   }
 }
