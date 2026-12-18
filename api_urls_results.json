@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T03:51:59.792573",
+  "timestamp": "2026-12-18T11:57:38.944564",
   "query": "\"api/v1/client/subscribe?token=\"",
   "search_type": "batch_regions",
   "regions_summary": "批量搜索 4 个地区: 沙特阿拉伯, 土耳其, 以色列, 印度",
@@ -10,13 +10,14 @@
     "印度 (gl=in, hl=hi, lr=lang_hi|lang_en|lang_zh-CN)"
   ],
   "regions_count": 4,
-  "total_urls": 5,
-  "original_urls": 9,
+  "total_urls": 6,
+  "original_urls": 10,
   "urls": [
-    "https://sub.example.invalid/api/v1/client/subscribe?token=xxxx",
-    "https://example.com/api/v1/client/subscribe?token=xxx",
-    "https://.../api/v1/client/subscribe?token=xxxx",
     "https://sub.example.com/api/v1/client/subscribe?token=YOUR",
-    "https://sub.example.com/api/v1/client/subscribe?token=demo"
+    "https://.../api/v1/client/subscribe?token=xxxx",
+    "https://sub.example.com/api/v1/client/subscribe?token=a1b2c3d4e5f6",
+    "https://sub.example.com/api/v1/client/subscribe?token=REDACTED",
+    "https://example-primary.invalid/api/v1/client/subscribe?token=REPLACE",
+    "https://example-backup.invalid/api/v1/client/subscribe?token=REPLACE"
   ]
 }

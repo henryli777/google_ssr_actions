@@ -2612,5 +2612,8 @@
   "https://example.invalid/api/v1/client/subscribe?token=REDACTED": "2026-12-17",
   "https://sub.example.invalid/api/v1/client/subscribe?token=TOKEN": "2026-12-17",
   "http://38.55.97.141:12321/api/v1/client/subscribe?token=2b91ba5f477eb95aeb9c29be9f7ac6bb": "2026-12-17",
-  "https://sub.example.com/api/v1/client/subscribe?token=demo": "2026-12-18"
+  "https://sub.example.com/api/v1/client/subscribe?token=demo": "2026-12-18",
+  "https://example-backup.invalid/api/v1/client/subscribe?token=REPLACE": "2026-12-18",
+  "https://example-primary.invalid/api/v1/client/subscribe?token=REPLACE": "2026-12-18",
+  "https://sub.example.com/api/v1/client/subscribe?token=a1b2c3d4e5f6": "2026-12-18"
 }
