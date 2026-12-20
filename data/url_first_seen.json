@@ -2618,5 +2618,6 @@
   "https://sub.example.com/api/v1/client/subscribe?token=a1b2c3d4e5f6": "2026-12-18",
   "http://38.55.97.141:12321/api/v1/client/subscribe?token=c5ab8477f78987792d7b74371f792fbc": "2026-12-19",
   "https://xxx.com/api/v1/client/subscribe?token=abcdef": "2026-12-19",
-  "https://yfjc.xyz/api/v1/client/subscribe?token=d9a0c3086a63cc87e97ce2acabfa4c53": "2026-12-20"
+  "https://yfjc.xyz/api/v1/client/subscribe?token=d9a0c3086a63cc87e97ce2acabfa4c53": "2026-12-20",
+  "https://sub.example-gateway.net/api/v1/client/subscribe?token=demo": "2026-12-20"
 }
