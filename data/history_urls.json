@@ -1860,6 +1860,7 @@
   "https://sub.example.invalid/api/v1/client/subscribe?token=REDACTED",
   "https://sub.example.invalid/api/v1/client/subscribe?token=TOKEN",
   "https://sub.example.invalid/api/v1/client/subscribe?token=a8f9c2e",
+  "https://sub.example.net/api/v1/client/subscribe?token=demo",
   "https://sub.example.org/api/v1/client/subscribe?token=8f3a9c2e7b1d4f60a5c8e2d9b7f1a3c6",
   "https://sub.example.org/api/v1/client/subscribe?token=REDACTED",
   "https://sub.feimaoyun.com/api/v1/client/subscribe?token=BACKUP",
