@@ -1857,6 +1857,7 @@
   "https://sub.example.com/api/v1/client/subscribe?token=xxxxxx",
   "https://sub.example.com/api/v1/client/subscribe?token=xxxxxxxxxxxxxxxx",
   "https://sub.example.com/api/v1/client/subscribe?token=your",
+  "https://sub.example.invalid/api/v1/client/subscribe?token=9f8a7b6c5d4e3f2a",
   "https://sub.example.invalid/api/v1/client/subscribe?token=DEMO",
   "https://sub.example.invalid/api/v1/client/subscribe?token=PLACEHOLDER",
   "https://sub.example.invalid/api/v1/client/subscribe?token=REDACTED",
