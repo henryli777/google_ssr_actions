@@ -2621,5 +2621,6 @@
   "https://yfjc.xyz/api/v1/client/subscribe?token=d9a0c3086a63cc87e97ce2acabfa4c53": "2026-12-20",
   "https://sub.example-gateway.net/api/v1/client/subscribe?token=demo": "2026-12-20",
   "https://sub.example.invalid/api/v1/client/subscribe?token=PLACEHOLDER": "2026-12-20",
-  "https://sub.example.net/api/v1/client/subscribe?token=demo": "2026-12-21"
+  "https://sub.example.net/api/v1/client/subscribe?token=demo": "2026-12-21",
+  "https://sub.example.com/api/v1/client/subscribe?token=xxxxxxxxxxxxxxxx": "2026-12-21"
 }
