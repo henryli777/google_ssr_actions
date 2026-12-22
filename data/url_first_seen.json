@@ -2625,5 +2625,6 @@
   "https://sub.example.com/api/v1/client/subscribe?token=xxxxxxxxxxxxxxxx": "2026-12-21",
   "https://dash.yfjc.xyz/api/v1/client/subscribe?token=ccc5296cd184b43946590a2e840a28e9": "2026-12-21",
   "https://sub.example.invalid/api/v1/client/subscribe?token=9f8a7b6c5d4e3f2a": "2026-12-22",
-  "https://sub.example.com/api/v1/client/subscribe?token=EXAMPLE": "2026-12-22"
+  "https://sub.example.com/api/v1/client/subscribe?token=EXAMPLE": "2026-12-22",
+  "http://38.55.97.141:12321/api/v1/client/subscribe?token=a3fa0d6e6ee88ef00d90dd501924b9f1": "2026-12-23"
 }
