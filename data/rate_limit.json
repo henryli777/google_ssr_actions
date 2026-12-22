@@ -4704,10 +4704,10 @@
     "next_allowed_at": 1797948768.624262
   },
   "https://xsus.moe/api/v1/client/subscribe?token=4c1f8f412cd5e46a7fa883ef9f08a04c": {
-    "hits": 283,
-    "last_reason": "body-hint",
-    "last_at": 1797825345.019306,
-    "next_allowed_at": 1797911745.019306
+    "hits": 284,
+    "last_reason": "http 403",
+    "last_at": 1797946209.7646062,
+    "next_allowed_at": 1798032609.7646062
   },
   "https://pub04.20251020a.top/api/v1/client/subscribe?token=16c299297bca84972869464564f5cc9d": {
     "hits": 286,
@@ -6576,10 +6576,10 @@
     "next_allowed_at": 1797948768.624262
   },
   "https://su.gwzxwk.com/api/v1/client/subscribe?token=beb83b46a24b24976fb5382f3fab7157": {
-    "hits": 249,
+    "hits": 250,
     "last_reason": "http 403",
-    "last_at": 1797723981.7865849,
-    "next_allowed_at": 1797810381.7865849
+    "last_at": 1797946209.7646062,
+    "next_allowed_at": 1798032609.7646062
   },
   "https://www.yuntt.sbs/api/v1/client/subscribe?token=223aa5d1dd79d32ec8aa1b1d25a9f0e4": {
     "hits": 276,
@@ -7716,10 +7716,10 @@
     "next_allowed_at": 1796068648.3994472
   },
   "https://su.gwzxwk.com/api/v1/client/subscribe?token=c2c077c5c497219a9564844bbd6395a3": {
-    "hits": 217,
-    "last_reason": "body-hint",
-    "last_at": 1797825345.019306,
-    "next_allowed_at": 1797911745.019306
+    "hits": 218,
+    "last_reason": "http 403",
+    "last_at": 1797946209.7646062,
+    "next_allowed_at": 1798032609.7646062
   },
   "https://jkcloud.icu/api/v1/client/subscribe?token=0dc73c2e48565643dd7f35d53f401ba5": {
     "hits": 247,
@@ -12498,10 +12498,10 @@
     "next_allowed_at": 1797948768.624262
   },
   "https://su.gwzxwk.com/api/v1/client/subscribe?token=e5b6daf5bad085c7da5a035cb20e2922": {
-    "hits": 71,
-    "last_reason": "body-hint",
-    "last_at": 1797825345.019306,
-    "next_allowed_at": 1797911745.019306
+    "hits": 72,
+    "last_reason": "http 403",
+    "last_at": 1797946209.7646062,
+    "next_allowed_at": 1798032609.7646062
   },
   "https://sub.xxx.com/api/v1/client/subscribe?token=abc123def456": {
     "hits": 16,
@@ -15126,34 +15126,34 @@
     "next_allowed_at": 1797978304.9127223
   },
   "https://sub.example-gateway.net/api/v1/client/subscribe?token=demo": {
-    "hits": 7,
+    "hits": 8,
     "last_reason": "body-hint",
-    "last_at": 1797862368.624262,
-    "next_allowed_at": 1797919968.624262
+    "last_at": 1797946209.7646062,
+    "next_allowed_at": 1798032609.7646062
   },
   "https://sub.example.invalid/api/v1/client/subscribe?token=PLACEHOLDER": {
-    "hits": 6,
+    "hits": 7,
     "last_reason": "body-hint",
-    "last_at": 1797891904.9127223,
-    "next_allowed_at": 1797920704.9127223
+    "last_at": 1797946209.7646062,
+    "next_allowed_at": 1798003809.7646062
   },
   "https://sub.example.net/api/v1/client/subscribe?token=demo": {
-    "hits": 5,
+    "hits": 6,
     "last_reason": "body-hint",
-    "last_at": 1797917433.2751114,
-    "next_allowed_at": 1797931833.2751114
+    "last_at": 1797946209.7646062,
+    "next_allowed_at": 1797975009.7646062
   },
   "https://sub.example.com/api/v1/client/subscribe?token=xxxxxxxxxxxxxxxx": {
-    "hits": 4,
+    "hits": 5,
     "last_reason": "body-hint",
-    "last_at": 1797917433.2751114,
-    "next_allowed_at": 1797924633.2751114
+    "last_at": 1797946209.7646062,
+    "next_allowed_at": 1797960609.7646062
   },
   "https://dash.yfjc.xyz/api/v1/client/subscribe?token=ccc5296cd184b43946590a2e840a28e9": {
-    "hits": 3,
+    "hits": 4,
     "last_reason": "http 403",
-    "last_at": 1797917433.2751114,
-    "next_allowed_at": 1797921033.2751114
+    "last_at": 1797946209.7646062,
+    "next_allowed_at": 1797953409.7646062
   },
   "https://f-sub.xn--8pr28c250c1edz9a.xn--fiqs8s/api/v1/client/subscribe?token=ca03c034b7f44ed2924576087f11ce1a": {
     "hits": 2,
@@ -15168,10 +15168,10 @@
     "next_allowed_at": 1797892804.9127223
   },
   "https://sub.example.invalid/api/v1/client/subscribe?token=9f8a7b6c5d4e3f2a": {
-    "hits": 2,
+    "hits": 3,
     "last_reason": "body-hint",
-    "last_at": 1797917433.2751114,
-    "next_allowed_at": 1797919233.2751114
+    "last_at": 1797946209.7646062,
+    "next_allowed_at": 1797949809.7646062
   },
   "https://www.ckcloud.xyz/api/v1/client/subscribe?token=0cb4cafb14086968cc2f766cec46c4bb": {
     "hits": 1,
@@ -15186,9 +15186,15 @@
     "next_allowed_at": 1797919233.2751114
   },
   "https://z-sub.xn--8pr28c250c1edz9a.xn--fiqs8s/api/v1/client/subscribe?token=e09600da4a8db0de25a761bef0edcf7d": {
-    "hits": 2,
+    "hits": 3,
     "last_reason": "body-hint",
-    "last_at": 1797917433.2751114,
-    "next_allowed_at": 1797919233.2751114
+    "last_at": 1797946209.7646062,
+    "next_allowed_at": 1797949809.7646062
+  },
+  "https://sub.example.com/api/v1/client/subscribe?token=EXAMPLE": {
+    "hits": 1,
+    "last_reason": "body-hint",
+    "last_at": 1797946209.7646062,
+    "next_allowed_at": 1797947109.7646062
   }
 }

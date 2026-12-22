@@ -1846,6 +1846,7 @@
   "https://sub.example.com/api/v1/client/subscribe?token=8f2c",
   "https://sub.example.com/api/v1/client/subscribe?token=8f3a2b1c9d4e5f6a",
   "https://sub.example.com/api/v1/client/subscribe?token=8f9a2c4b7e1d",
+  "https://sub.example.com/api/v1/client/subscribe?token=EXAMPLE",
   "https://sub.example.com/api/v1/client/subscribe?token=REDACTED",
   "https://sub.example.com/api/v1/client/subscribe?token=YOUR",
   "https://sub.example.com/api/v1/client/subscribe?token=a1b2c3d4e5f6",
