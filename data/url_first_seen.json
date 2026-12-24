@@ -2629,5 +2629,8 @@
   "http://38.55.97.141:12321/api/v1/client/subscribe?token=a3fa0d6e6ee88ef00d90dd501924b9f1": "2026-12-23",
   "https://backup.example.com/api/v1/client/subscribe?token=REPLACE": "2026-12-23",
   "https://primary.example.com/api/v1/client/subscribe?token=REPLACE": "2026-12-23",
-  "https://qiang0301.xn--chqu2nzsxv3y.com/api/v1/client/subscribe?token=a1352d7c6091ca5ca7a586003f283d7b": "2026-12-24"
+  "https://qiang0301.xn--chqu2nzsxv3y.com/api/v1/client/subscribe?token=a1352d7c6091ca5ca7a586003f283d7b": "2026-12-24",
+  "https://backup.example.invalid/api/v1/client/subscribe?token=REPLACE": "2026-12-24",
+  "https://sub.example.invalid/api/v1/client/subscribe?token=REPLACE": "2026-12-24",
+  "https://your-airport-domain.com/api/v1/client/subscribe?token=YOUR": "2026-12-24"
 }
