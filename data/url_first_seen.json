@@ -2634,5 +2634,6 @@
   "https://sub.example.invalid/api/v1/client/subscribe?token=REPLACE": "2026-12-24",
   "https://your-airport-domain.com/api/v1/client/subscribe?token=YOUR": "2026-12-24",
   "https://link123.52pokemon66.cc/api/v1/client/subscribe?token=11fb8f7b7ab426b65b1ffd64203ac10e": "2026-12-25",
-  "https://link123.52pokemon66.cc/api/v1/client/subscribe?token=335a4915ffbe7465f54948963ab56ba7": "2026-12-25"
+  "https://link123.52pokemon66.cc/api/v1/client/subscribe?token=335a4915ffbe7465f54948963ab56ba7": "2026-12-25",
+  "https://106.14.167.107:1443/api/v1/client/subscribe?token=d64663ebb0357e73c463266a40d543e9": "2026-12-25"
 }
