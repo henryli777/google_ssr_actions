@@ -2637,5 +2637,6 @@
   "https://link123.52pokemon66.cc/api/v1/client/subscribe?token=335a4915ffbe7465f54948963ab56ba7": "2026-12-25",
   "https://106.14.167.107:1443/api/v1/client/subscribe?token=d64663ebb0357e73c463266a40d543e9": "2026-12-25",
   "https://sub.backup.example.invalid/api/v1/client/subscribe?token=REDACTED": "2026-12-25",
-  "https://sub.primary.example.invalid/api/v1/client/subscribe?token=REDACTED": "2026-12-25"
+  "https://sub.primary.example.invalid/api/v1/client/subscribe?token=REDACTED": "2026-12-25",
+  "https://sub.example.com/api/v1/client/subscribe?token=3f9a1c": "2026-12-27"
 }
