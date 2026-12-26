@@ -5478,10 +5478,10 @@
     "next_allowed_at": 1798278905.244039
   },
   "https://jgpyjc.top/api/v1/client/subscribe?token=b344d0ac346b7c8b116ee7cedd774f31100": {
-    "hits": 33,
+    "hits": 34,
     "last_reason": "body-hint",
-    "last_at": 1797825345.019306,
-    "next_allowed_at": 1797911745.019306
+    "last_at": 1798246536.6980023,
+    "next_allowed_at": 1798332936.6980023
   },
   "https://gates.djjc.cfd/api/v1/client/subscribe?token=94530d03ca11d120b1bb6273440a73c5": {
     "hits": 353,
@@ -7104,28 +7104,28 @@
     "next_allowed_at": 1797978304.9127223
   },
   "https://jgpyjc.top/api/v1/client/subscribe?token=38c535da0ec5ea58821a20b6c091e2d1": {
-    "hits": 12,
-    "last_reason": "body-hint",
-    "last_at": 1797825345.019306,
-    "next_allowed_at": 1797911745.019306
-  },
-  "https://jgpyjc.top/api/v1/client/subscribe?token=7907b5c327e5f297d992eaebc3f59974": {
-    "hits": 12,
-    "last_reason": "body-hint",
-    "last_at": 1797825345.019306,
-    "next_allowed_at": 1797911745.019306
-  },
-  "https://jgpyjc.top/api/v1/client/subscribe?token=84edffc4cc62faaad58777215f92baa5": {
     "hits": 13,
     "last_reason": "body-hint",
-    "last_at": 1797825345.019306,
-    "next_allowed_at": 1797911745.019306
+    "last_at": 1798246536.6980023,
+    "next_allowed_at": 1798332936.6980023
+  },
+  "https://jgpyjc.top/api/v1/client/subscribe?token=7907b5c327e5f297d992eaebc3f59974": {
+    "hits": 13,
+    "last_reason": "body-hint",
+    "last_at": 1798246536.6980023,
+    "next_allowed_at": 1798332936.6980023
+  },
+  "https://jgpyjc.top/api/v1/client/subscribe?token=84edffc4cc62faaad58777215f92baa5": {
+    "hits": 14,
+    "last_reason": "body-hint",
+    "last_at": 1798246536.6980023,
+    "next_allowed_at": 1798332936.6980023
   },
   "https://jgpyjc.top/api/v1/client/subscribe?token=b344d0ac346b7c8b116ee7cedd774f31": {
-    "hits": 12,
+    "hits": 13,
     "last_reason": "body-hint",
-    "last_at": 1797825345.019306,
-    "next_allowed_at": 1797911745.019306
+    "last_at": 1798246536.6980023,
+    "next_allowed_at": 1798332936.6980023
   },
   "https://fg88.whtjdasha.com/api/v1/client/subscribe?token=9ebbc735a946ef11c645b625184a1ecb": {
     "hits": 203,
@@ -15246,33 +15246,39 @@
     "next_allowed_at": 1798251650.318665
   },
   "https://link123.52pokemon66.cc/api/v1/client/subscribe?token=11fb8f7b7ab426b65b1ffd64203ac10e": {
-    "hits": 4,
+    "hits": 5,
     "last_reason": "http 403",
-    "last_at": 1798222850.318665,
-    "next_allowed_at": 1798230050.318665
+    "last_at": 1798246536.6980023,
+    "next_allowed_at": 1798260936.6980023
   },
   "https://link123.52pokemon66.cc/api/v1/client/subscribe?token=335a4915ffbe7465f54948963ab56ba7": {
-    "hits": 4,
+    "hits": 5,
     "last_reason": "http 403",
-    "last_at": 1798222850.318665,
-    "next_allowed_at": 1798230050.318665
+    "last_at": 1798246536.6980023,
+    "next_allowed_at": 1798260936.6980023
   },
   "https://106.14.167.107:1443/api/v1/client/subscribe?token=d64663ebb0357e73c463266a40d543e9": {
-    "hits": 3,
+    "hits": 4,
     "last_reason": "http 403",
-    "last_at": 1798222850.318665,
-    "next_allowed_at": 1798226450.318665
+    "last_at": 1798246536.6980023,
+    "next_allowed_at": 1798253736.6980023
   },
   "https://sub.backup.example.invalid/api/v1/client/subscribe?token=REDACTED": {
-    "hits": 2,
+    "hits": 3,
     "last_reason": "body-hint",
-    "last_at": 1798222850.318665,
-    "next_allowed_at": 1798224650.318665
+    "last_at": 1798246536.6980023,
+    "next_allowed_at": 1798250136.6980023
   },
   "https://sub.primary.example.invalid/api/v1/client/subscribe?token=REDACTED": {
-    "hits": 2,
+    "hits": 3,
     "last_reason": "body-hint",
-    "last_at": 1798222850.318665,
-    "next_allowed_at": 1798224650.318665
+    "last_at": 1798246536.6980023,
+    "next_allowed_at": 1798250136.6980023
+  },
+  "https://proxyinfo.net/api/v1/client/subscribe?token=aa82d901002abe1bed3b23d39af6901e": {
+    "hits": 1,
+    "last_reason": "body-hint",
+    "last_at": 1798246536.6980023,
+    "next_allowed_at": 1798247436.6980023
   }
 }
