@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T21:57:58.029870",
+  "timestamp": "2026-12-29T21:43:48.689184",
   "query": "\"api/v1/client/subscribe?token=\"",
   "search_type": "batch_regions",
   "regions_summary": "批量搜索 4 个地区: 沙特阿拉伯, 土耳其, 以色列, 印度",
@@ -13,7 +13,7 @@
   "total_urls": 2,
   "original_urls": 2,
   "urls": [
-    "https://link123.52pokemon66.cc/api/v1/client/subscribe?token=335a4915ffbe7465f54948963ab56ba7",
-    "https://your-provider.example/api/v1/client/subscribe?token=YOUR"
+    "https://example.com/api/v1/client/subscribe?token=xxxx",
+    "https://your-airport.com/api/v1/client/subscribe?token=xxxx"
   ]
 }
