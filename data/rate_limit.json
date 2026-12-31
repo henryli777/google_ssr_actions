@@ -4302,10 +4302,10 @@
     "next_allowed_at": 1798779533.8194528
   },
   "https://kuaiqiangshou.xyz/api/v1/client/subscribe?token=c9bfec5b1ac2276f2a31b4ed8969e089": {
-    "hits": 11,
+    "hits": 12,
     "last_reason": "http 403",
-    "last_at": 1798664736.4366121,
-    "next_allowed_at": 1798751136.4366121
+    "last_at": 1798751675.3241036,
+    "next_allowed_at": 1798838075.3241036
   },
   "https://mc.jiedianxielou.workers.dev/api/v1/client/subscribe?token=22a82bc9a50b426b944bdeca4c4c2168": {
     "hits": 1,
@@ -4704,10 +4704,10 @@
     "next_allowed_at": 1798779533.8194528
   },
   "https://xsus.moe/api/v1/client/subscribe?token=4c1f8f412cd5e46a7fa883ef9f08a04c": {
-    "hits": 290,
-    "last_reason": "body-hint",
-    "last_at": 1798664736.4366121,
-    "next_allowed_at": 1798751136.4366121
+    "hits": 291,
+    "last_reason": "http 403",
+    "last_at": 1798751675.3241036,
+    "next_allowed_at": 1798838075.3241036
   },
   "https://pub04.20251020a.top/api/v1/client/subscribe?token=16c299297bca84972869464564f5cc9d": {
     "hits": 294,
@@ -6834,10 +6834,10 @@
     "next_allowed_at": 1798779533.8194528
   },
   "https://osaip.ftcos.click/api/v1/client/subscribe?token=30ffa0f1f58a7482906553af1374f1c7": {
-    "hits": 142,
+    "hits": 143,
     "last_reason": "body-hint",
-    "last_at": 1790419781.8691525,
-    "next_allowed_at": 1790506181.8691525
+    "last_at": 1798751675.3241036,
+    "next_allowed_at": 1798838075.3241036
   },
   "https://moes.lnaspiring.com/Moe233-Subs/qwbm/api/v1/client/subscribe?token=e4a48770537e9e47347439adefb34ac9": {
     "hits": 273,
@@ -8178,10 +8178,10 @@
     "next_allowed_at": 1798779533.8194528
   },
   "https://xsus.jolqx.cn/api/v1/client/subscribe?token=00506d5069a735b2144ef04ec5d4dc77": {
-    "hits": 94,
+    "hits": 95,
     "last_reason": "body-hint",
-    "last_at": 1798580791.4684322,
-    "next_allowed_at": 1798667191.4684322
+    "last_at": 1798751675.3241036,
+    "next_allowed_at": 1798838075.3241036
   },
   "https://link123.52pokemon99.cc/api/v1/client/subscribe?token=7d27ee9fc0dee9b0d537997e991f877d": {
     "hits": 125,
@@ -8628,10 +8628,10 @@
     "next_allowed_at": 1798779533.8194528
   },
   "https://xsus.jolqx.cn/api/v1/client/subscribe?token=d3e458b4534322953263f2631d25ed80": {
-    "hits": 76,
+    "hits": 77,
     "last_reason": "body-hint",
-    "last_at": 1798580791.4684322,
-    "next_allowed_at": 1798667191.4684322
+    "last_at": 1798751675.3241036,
+    "next_allowed_at": 1798838075.3241036
   },
   "https://go.xfxssr.me/api/v1/client/subscribe?token=decbca2a48daf99f5b5e490d572d55c1": {
     "hits": 205,
@@ -8808,16 +8808,16 @@
     "next_allowed_at": 1792725213.7506647
   },
   "https://xsus.jolqx.cn/api/v1/client/subscribe?token=be6ec6f84bac98fc6523a86fe10d1080": {
-    "hits": 59,
+    "hits": 60,
     "last_reason": "body-hint",
-    "last_at": 1798580791.4684322,
-    "next_allowed_at": 1798667191.4684322
+    "last_at": 1798751675.3241036,
+    "next_allowed_at": 1798838075.3241036
   },
   "https://xsus.jolqx.cn/api/v1/client/subscribe?token=c5fab0a4475da0e0055aeaeac27a935a": {
-    "hits": 59,
+    "hits": 60,
     "last_reason": "body-hint",
-    "last_at": 1798580791.4684322,
-    "next_allowed_at": 1798667191.4684322
+    "last_at": 1798751675.3241036,
+    "next_allowed_at": 1798838075.3241036
   },
   "https://msub.xn--m7r52rosihxm.com/api/v1/client/subscribe?token=b6c1e6751307fdf957987220411ea34c": {
     "hits": 197,
@@ -9210,10 +9210,10 @@
     "next_allowed_at": 1798811725.0648882
   },
   "https://xsus.jolqx.cn/api/v1/client/subscribe?token=48c77a925279de459c21bba1d71f30a7": {
-    "hits": 59,
+    "hits": 60,
     "last_reason": "body-hint",
-    "last_at": 1798580791.4684322,
-    "next_allowed_at": 1798667191.4684322
+    "last_at": 1798751675.3241036,
+    "next_allowed_at": 1798838075.3241036
   },
   "https://ransa.niubiliuliuliuwocao.a.kuaivpn.app/api/v1/client/subscribe?token=d59cc66f98204f18da65b8cff1d0f7d8": {
     "hits": 60,
@@ -15222,10 +15222,10 @@
     "next_allowed_at": 1798779533.8194528
   },
   "https://backup.example.invalid/api/v1/client/subscribe?token=REPLACE": {
-    "hits": 11,
+    "hits": 12,
     "last_reason": "body-hint",
-    "last_at": 1798664736.4366121,
-    "next_allowed_at": 1798751136.4366121
+    "last_at": 1798751675.3241036,
+    "next_allowed_at": 1798838075.3241036
   },
   "https://baipiaoyun-oss.freeloadcloud.eu/api/v1/client/subscribe?token=a9418d481f2c4005ae01ac74f59aff9f": {
     "hits": 1,
@@ -15234,16 +15234,16 @@
     "next_allowed_at": 1798075589.498898
   },
   "https://sub.example.invalid/api/v1/client/subscribe?token=REPLACE": {
-    "hits": 11,
+    "hits": 12,
     "last_reason": "body-hint",
-    "last_at": 1798664736.4366121,
-    "next_allowed_at": 1798751136.4366121
+    "last_at": 1798751675.3241036,
+    "next_allowed_at": 1798838075.3241036
   },
   "https://your-airport-domain.com/api/v1/client/subscribe?token=YOUR": {
-    "hits": 11,
+    "hits": 12,
     "last_reason": "body-hint",
-    "last_at": 1798664736.4366121,
-    "next_allowed_at": 1798751136.4366121
+    "last_at": 1798751675.3241036,
+    "next_allowed_at": 1798838075.3241036
   },
   "https://link123.52pokemon66.cc/api/v1/client/subscribe?token=11fb8f7b7ab426b65b1ffd64203ac10e": {
     "hits": 11,
@@ -15264,16 +15264,16 @@
     "next_allowed_at": 1798811725.0648882
   },
   "https://sub.backup.example.invalid/api/v1/client/subscribe?token=REDACTED": {
-    "hits": 10,
+    "hits": 11,
     "last_reason": "body-hint",
-    "last_at": 1798664736.4366121,
-    "next_allowed_at": 1798751136.4366121
+    "last_at": 1798751675.3241036,
+    "next_allowed_at": 1798838075.3241036
   },
   "https://sub.primary.example.invalid/api/v1/client/subscribe?token=REDACTED": {
-    "hits": 10,
+    "hits": 11,
     "last_reason": "body-hint",
-    "last_at": 1798664736.4366121,
-    "next_allowed_at": 1798751136.4366121
+    "last_at": 1798751675.3241036,
+    "next_allowed_at": 1798838075.3241036
   },
   "https://proxyinfo.net/api/v1/client/subscribe?token=aa82d901002abe1bed3b23d39af6901e": {
     "hits": 1,
@@ -15282,10 +15282,10 @@
     "next_allowed_at": 1798247436.6980023
   },
   "https://sub.example.com/api/v1/client/subscribe?token=3f9a1c": {
-    "hits": 9,
+    "hits": 10,
     "last_reason": "body-hint",
-    "last_at": 1798664736.4366121,
-    "next_allowed_at": 1798751136.4366121
+    "last_at": 1798751675.3241036,
+    "next_allowed_at": 1798838075.3241036
   },
   "https://domain.example/api/v1/client/subscribe?token=xxxxxx": {
     "hits": 9,
@@ -15318,9 +15318,9 @@
     "next_allowed_at": 1798400578.840597
   },
   "https://your-provider.example/api/v1/client/subscribe?token=YOUR": {
-    "hits": 7,
+    "hits": 8,
     "last_reason": "body-hint",
-    "last_at": 1798693133.8194528,
-    "next_allowed_at": 1798750733.8194528
+    "last_at": 1798751675.3241036,
+    "next_allowed_at": 1798838075.3241036
   }
 }
