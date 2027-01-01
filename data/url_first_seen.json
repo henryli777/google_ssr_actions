@@ -2642,5 +2642,8 @@
   "https://domain.example/api/v1/client/subscribe?token=xxxxxx": "2026-12-27",
   "https://your-provider.example/api/v1/client/subscribe?token=YOUR": "2026-12-29",
   "https://guolicheng.cfd/api/v1/client/subscribe?token=b974e5e2315b0a53eadf36df6e0928d8": "2027-01-01",
-  "https://sub.example.invalid/api/v1/client/subscribe?token=SAMPLE": "2027-01-01"
+  "https://sub.example.invalid/api/v1/client/subscribe?token=SAMPLE": "2027-01-01",
+  "http://38.55.97.141:12321/api/v1/client/subscribe?token=934a927ccee032431657a89d8554ddb0": "2027-01-02",
+  "http://38.55.97.141:12321/api/v1/client/subscribe?token=a72852e0d31214aa5ca4af272f927bfe": "2027-01-02",
+  "https://dy.youxixia.top/api/v1/client/subscribe?token=1d217964f1a82e168b7a2b80ffa722f2": "2027-01-02"
 }
