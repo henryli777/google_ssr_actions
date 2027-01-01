@@ -2641,5 +2641,6 @@
   "https://sub.example.com/api/v1/client/subscribe?token=3f9a1c": "2026-12-27",
   "https://domain.example/api/v1/client/subscribe?token=xxxxxx": "2026-12-27",
   "https://your-provider.example/api/v1/client/subscribe?token=YOUR": "2026-12-29",
-  "https://guolicheng.cfd/api/v1/client/subscribe?token=b974e5e2315b0a53eadf36df6e0928d8": "2027-01-01"
+  "https://guolicheng.cfd/api/v1/client/subscribe?token=b974e5e2315b0a53eadf36df6e0928d8": "2027-01-01",
+  "https://sub.example.invalid/api/v1/client/subscribe?token=SAMPLE": "2027-01-01"
 }
